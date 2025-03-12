@@ -9,6 +9,7 @@ namespace DAL.Model
     public class CgpaHistory : IEntity
     {
         public string? StudentName { get; set; }
-        public double Cgpa { get; set; }     
+        public double Cgpa { get; set; }   
+        public string? Checkbook { get; set; }   
     }
 }

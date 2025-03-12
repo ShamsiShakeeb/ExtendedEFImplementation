@@ -10,3 +10,16 @@ C:\Users\BS483\source\repos\KhatiExtendEFNugetImplementation\DAL\obj\Debug\net6.
 C:\Users\BS483\source\repos\KhatiExtendEFNugetImplementation\DAL\obj\Debug\net6.0\refint\DAL.dll
 C:\Users\BS483\source\repos\KhatiExtendEFNugetImplementation\DAL\obj\Debug\net6.0\DAL.pdb
 C:\Users\BS483\source\repos\KhatiExtendEFNugetImplementation\DAL\obj\Debug\net6.0\ref\DAL.dll
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\bin\Debug\net6.0\DAL.deps.json
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\bin\Debug\net6.0\DAL.dll
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\bin\Debug\net6.0\DAL.pdb
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.csproj.AssemblyReference.cache
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.AssemblyInfoInputs.cache
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.AssemblyInfo.cs
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.csproj.CoreCompileInputs.cache
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.sourcelink.json
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.dll
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\refint\DAL.dll
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\DAL.pdb
+C:\MyProductionLibrary\ExtendedEFImplementation\DAL\obj\Debug\net6.0\ref\DAL.dll

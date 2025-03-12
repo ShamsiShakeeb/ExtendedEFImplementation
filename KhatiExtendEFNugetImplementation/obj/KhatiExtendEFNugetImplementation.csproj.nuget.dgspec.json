@@ -1,38 +1,38 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj": {}
+    "C:\\MyProductionLibrary\\ExtendedEFImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj": {}
   },
   "projects": {
-    "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\DAL.csproj": {
+    "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\DAL.csproj",
+        "projectUniqueName": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\DAL.csproj",
         "projectName": "DAL",
-        "projectPath": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\DAL.csproj",
-        "packagesPath": "C:\\Users\\BS483\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\obj\\",
+        "projectPath": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\DAL.csproj",
+        "packagesPath": "C:\\Users\\BS01389\\.nuget\\packages\\",
+        "outputPath": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Microsoft\\Xamarin\\NuGet\\",
-          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\BS483\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Users\\BS01389\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "net6.0"
+          "net8.0"
         ],
         "sources": {
           "C:\\MyNugetPackage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net6.0": {
-            "targetAlias": "net6.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {}
           }
         },
@@ -40,15 +40,26 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
-        "net6.0": {
-          "targetAlias": "net6.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "KhatiExtendedEF": {
               "target": "Package",
-              "version": "[6.0.3, )"
+              "version": "[8.0.18, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.13, )"
             }
           },
           "imports": [
@@ -57,7 +68,8 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
@@ -66,42 +78,42 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj": {
+    "C:\\MyProductionLibrary\\ExtendedEFImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj",
+        "projectUniqueName": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj",
         "projectName": "KhatiExtendEFNugetImplementation",
-        "projectPath": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj",
-        "packagesPath": "C:\\Users\\BS483\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation\\obj\\",
+        "projectPath": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\KhatiExtendEFNugetImplementation\\KhatiExtendEFNugetImplementation.csproj",
+        "packagesPath": "C:\\Users\\BS01389\\.nuget\\packages\\",
+        "outputPath": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\KhatiExtendEFNugetImplementation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Microsoft\\Xamarin\\NuGet\\",
-          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\BS483\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Users\\BS01389\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "net6.0"
+          "net8.0"
         ],
         "sources": {
           "C:\\MyNugetPackage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net6.0": {
-            "targetAlias": "net6.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\DAL.csproj": {
-                "projectPath": "C:\\Users\\BS483\\source\\repos\\KhatiExtendEFNugetImplementation\\DAL\\DAL.csproj"
+              "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\DAL.csproj": {
+                "projectPath": "C:\\MyProductionLibrary\\ExtendedEFImplementation\\DAL\\DAL.csproj"
               }
             }
           }
@@ -110,15 +122,26 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
-        "net6.0": {
-          "targetAlias": "net6.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "KhatiExtendedEF": {
               "target": "Package",
-              "version": "[6.0.3, )"
+              "version": "[8.0.18, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.13, )"
             }
           },
           "imports": [
@@ -127,7 +150,8 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
@@ -139,7 +163,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -24,7 +24,7 @@ namespace KhatiExtendEFNugetImplementation.Controllers
             };
             var result = await _studentRepo.Commit(async () =>
             {
-                var res = await _studentRepo.Insert(model);
+                var res = await _studentRepo.InsertAsync(model);
                 return res;
             });
             var get = await _studentRepo.GetListAsync();
