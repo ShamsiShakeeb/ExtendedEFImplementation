@@ -16,7 +16,7 @@ namespace DAL
 
         public override string connectionString()
         {
-            return _configuration.GetConnectionString("DevConnection");
+            return _configuration.GetConnectionString("DevConnection")??"";
         }
 
         public override void EntityBinder(ModelBuilder modelBuilder)

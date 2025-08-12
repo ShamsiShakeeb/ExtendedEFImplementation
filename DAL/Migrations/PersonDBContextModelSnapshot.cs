@@ -69,6 +69,22 @@ namespace DAL.Migrations
                     b.ToTable("History", (string)null);
                 });
 
+            modelBuilder.Entity("DAL.Model.Log", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Message")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Log", (string)null);
+                });
+
             modelBuilder.Entity("DAL.Model.Student", b =>
                 {
                     b.Property<int>("Id")
